@@ -1,0 +1,6 @@
+CREATE PROCEDURE GetOldestAndNewestDisk
+AS
+BEGIN
+    SELECT TOP 1 * FROM Disks ORDER BY ReleaseDate ASC;
+    SELECT TOP 1 * FROM Disks ORDER BY ReleaseDate DESC;
+END
